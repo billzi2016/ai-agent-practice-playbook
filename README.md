@@ -1,4 +1,4 @@
-# AI Agent Practice Playbook
+# AI Agent Practice Playbook（多智能体备忘录/沉思录）
 
 本仓库用于整理 AI Agent 在日常学习、开发、文档整理、项目管理和自动化工作流中的使用心得。内容以实践记录为主，兼顾方法总结、问题复盘和可复用模板。
 
@@ -30,6 +30,7 @@ ai-agent-practice-playbook/
 ├── 09_ci_cd_and_workflow_protection.ipynb
 ├── 10_the_ai_infrastructure_trap.ipynb
 ├── 11_social_aftershocks_and_economic_repayment.ipynb
+├── 12_ai_assisted_programming_and_forced_ranking_cannot_coexist.ipynb
 └── .gitignore
 ```
 
@@ -48,5 +49,4 @@ ai-agent-practice-playbook/
 - `09_ci_cd_and_workflow_protection.ipynb`：CI/CD、Git 工作流与对 AI 的“物理隔离”。
 - `10_the_ai_infrastructure_trap.ipynb`：AI 基础设施陷阱：电力海啸、3nm 寿命与芯片的 DeepSeek 时刻。
 - `11_social_aftershocks_and_economic_repayment.ipynb`：社会余震：数字阿拉巴契亚与里根经济学的最后还债。
-
-
+- `12_ai_assisted_programming_and_forced_ranking_cannot_coexist.ipynb`：AI 辅助编程与末位淘汰制不可能并存：Uber 的 token 预算失控、KPI 激励扭曲与代码库坍塌风险。
