@@ -27,6 +27,9 @@ ai-agent-practice-playbook/
 ├── 06_ai_is_bad_news_for_programmers.ipynb
 ├── 07_ai_should_do_fill_in_the_blank_tasks.ipynb
 ├── 08_sdd_and_spec_kit_supervision.ipynb
+├── 09_ci_cd_and_workflow_protection.ipynb
+├── 10_the_ai_infrastructure_trap.ipynb
+├── 11_social_aftershocks_and_economic_repayment.ipynb
 └── .gitignore
 ```
 
@@ -42,3 +45,8 @@ ai-agent-practice-playbook/
 - `06_ai_is_bad_news_for_programmers.ipynb`：AI 到来对程序员的压力、责任和竞争影响。
 - `07_ai_should_do_fill_in_the_blank_tasks.ipynb`：让 AI 做填空题，而不是开放作文。
 - `08_sdd_and_spec_kit_supervision.ipynb`：SDD、GitHub Spec Kit 和更强效的 AI 监督工具。
+- `09_ci_cd_and_workflow_protection.ipynb`：CI/CD、Git 工作流与对 AI 的“物理隔离”。
+- `10_the_ai_infrastructure_trap.ipynb`：AI 基础设施陷阱：电力海啸、3nm 寿命与芯片的 DeepSeek 时刻。
+- `11_social_aftershocks_and_economic_repayment.ipynb`：社会余震：数字阿拉巴契亚与里根经济学的最后还债。
+
+
